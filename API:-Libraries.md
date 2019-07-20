@@ -1,6 +1,6 @@
 The core of Overture revolves around the management of libraries.
 
-In Overture, a library is any [ModuleScript](https://developer.roblox.com/en-us/api-reference/class/ModuleScript) which is tagged with the [CollectionService](https://developer.roblox.com/en-us/api-reference/class/CollectionService) [`oLibrary`](https://github.com/devSparkle/Overture/wiki/API%3A-Libraries/_edit#olibrary) tag. **Overture will make no effort to replicate a library unless you instruct it to**, so remember to ensure that it is accessible to both the server and the client; when this behavior is desired. There's further information below on how Overture can help you achieve this.
+In Overture, a library is any [ModuleScript](https://developer.roblox.com/en-us/api-reference/class/ModuleScript) which is tagged with the [CollectionService](https://developer.roblox.com/en-us/api-reference/class/CollectionService) [`oLibrary`](https://github.com/devSparkle/Overture/wiki/API:-Libraries#olibrary) tag. **Overture will make no effort to replicate a library unless you instruct it to**, so remember to ensure that it is accessible to both the server and the client; when this behavior is desired. There's further information below on how Overture can help you achieve this.
 
 > Remember, all library names in Overture **must** be unique!
 
