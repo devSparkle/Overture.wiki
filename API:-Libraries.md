@@ -28,6 +28,6 @@ This function will search for the library in Overture's cache. If it finds the M
 require(ModuleScript)
 ```
 
-Should it not find the desired library, its behavior will adapt depending on whether Overture was called from the Server or the Client. 
+Should it not find the desired library, its behavior will adapt depending on whether Overture was required from the Server or the Client. 
 
 In the event that Overture was been required from the Server, an error will be thrown indicating the desired library does not exist. Otherwise, if Overture was invoked from the Client, it will infinitely yield until such time as a library with the provided name `LibraryName` is detected by Overture. This behavior ensures that the library will always load on the client, as long as it eventually replicates; regardless of how long it takes for the server to replicate it.
