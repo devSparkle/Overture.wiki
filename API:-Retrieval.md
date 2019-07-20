@@ -27,4 +27,4 @@ This can be useful when you want to guarantee another server script creates and 
 
 This method works in the same way as the Get method when the latter is invoked from the server. When this method is invoked, if the instance of the requested class with the provided name `InstanceName` does not yet exit, it will be created, regardless of whether the server or the client is making the request.
 
-This can be useful when creating BindableEvents/Functions meant to be used by the client to communicate with itself.
+This can be useful when creating `BindableEvents`/`BindableFunctions` meant to be used by the client to communicate with itself.
